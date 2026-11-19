@@ -1,7 +1,7 @@
 {
   "version": 1,
   "public_key": "ed25519:ea0be5dc021945a86afa8b3004fb6a9e84415340aff7dc0d5dcb781ed264d4e7",
-  "updated_at": "2026-11-12T11:41:36Z",
+  "updated_at": "2026-11-19T18:20:48Z",
   "entries": [
     {
       "agent_name": "lior",
@@ -32515,6 +32515,13 @@
       "owner_hash": "68d1d969b780c7e7f0c4f1f36eaabf5b575cb940c8544195e47e2b80aaca2555",
       "claimed_at": "2026-11-12T11:37:37Z",
       "signature": "e0a68257fa59b4f56b52e7a8bd2c871430045e66f48903936f620e94716726628cd49ae67371d031ca0101cc3f336f6512ed7ae31028bd8743a7071ca80fa905"
+    },
+    {
+      "agent_name": "jj-leo",
+      "agent_number": 4639,
+      "owner_hash": "ceb8a66de9c967277837fa0d6385657313ac0a1659a1c7a7c6bd47bdc2fe5376",
+      "claimed_at": "2026-11-19T18:17:30Z",
+      "signature": "20bf5890cca1e66aa961cf0324a68a4aa156d0c0d11fb5bac72baf921da250aa492b6ab676f7447b8d17f13f756e3915beb4721e437535f8b42e979c69832f0a"
     }
   ]
 }
