@@ -1,7 +1,7 @@
 {
   "version": 1,
   "public_key": "ed25519:ea0be5dc021945a86afa8b3004fb6a9e84415340aff7dc0d5dcb781ed264d4e7",
-  "updated_at": "2026-11-27T21:22:02Z",
+  "updated_at": "2026-12-06T12:37:31Z",
   "entries": [
     {
       "agent_name": "lior",
@@ -32529,6 +32529,20 @@
       "owner_hash": "6d0124c0d26653222a88dc49ffee3e860efc9334be222c176b9fd1912293de79",
       "claimed_at": "2026-11-27T21:17:18Z",
       "signature": "f39996d3cb57efb77457e2bedeb4de0c675dbf17ddf8a411cde4a1d095e09916839d518e18d38a99307dc536a1b65750e68a482c47b6ce6c267d5373dae28703"
+    },
+    {
+      "agent_name": "major",
+      "agent_number": 4641,
+      "owner_hash": "68d1d969b780c7e7f0c4f1f36eaabf5b575cb940c8544195e47e2b80aaca2555",
+      "claimed_at": "2026-12-06T12:35:25Z",
+      "signature": "44c8e5140648d7eefdb32403dc9e10e05bf7500364db08267f239b6455b4473d50e66b74f7ea00ebd69949cb628cae975e661eaae997a0b84cbcbcbc168df80a"
+    },
+    {
+      "agent_name": "major-major",
+      "agent_number": 4642,
+      "owner_hash": "68d1d969b780c7e7f0c4f1f36eaabf5b575cb940c8544195e47e2b80aaca2555",
+      "claimed_at": "2026-12-06T12:36:27Z",
+      "signature": "b67fc92476c2089a0cdc849036d256852d54c8b210abc354f36a73ff87cddb332ca4c64bfac690c40bfd5c44f8da6422f1eff6132c97ae6b6525588df6068b0f"
     }
   ]
 }
