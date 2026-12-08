@@ -1,7 +1,7 @@
 {
   "version": 1,
   "public_key": "ed25519:ea0be5dc021945a86afa8b3004fb6a9e84415340aff7dc0d5dcb781ed264d4e7",
-  "updated_at": "2026-12-08T16:57:41Z",
+  "updated_at": "2026-12-08T19:52:44Z",
   "entries": [
     {
       "agent_name": "lior",
@@ -32550,6 +32550,13 @@
       "owner_hash": "b6d71478cbdf5660cba03a001e2793b92ad18fe08b216a8aa8fb3fd77ed0d43b",
       "claimed_at": "2026-12-08T16:55:07Z",
       "signature": "8799d3205456fbbdfe461ebc289cac5462920d2e502804c9f929931e065fd5214a95e07b388b4d8461b544fb6c4573f53e2079e7e159c6dae6d19b0b7bd4c007"
+    },
+    {
+      "agent_name": "qinan",
+      "agent_number": 4644,
+      "owner_hash": "2d6c38c33f6585f8ed14e148981889d8b4e360e7b291f3e88a7fad7919eabbd3",
+      "claimed_at": "2026-12-08T19:51:55Z",
+      "signature": "41424180de26c1d8fc81b95d721d3f7a6582d5d3e96c57fd286f9a468d4cda003b0e9bbd01e5c2ea82b1dda831da4abfaa29c87883ecaf7ce91287f86e538c03"
     }
   ]
 }
