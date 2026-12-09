@@ -1,7 +1,7 @@
 {
   "version": 1,
   "public_key": "ed25519:ea0be5dc021945a86afa8b3004fb6a9e84415340aff7dc0d5dcb781ed264d4e7",
-  "updated_at": "2026-12-09T04:47:48Z",
+  "updated_at": "2026-12-09T10:22:52Z",
   "entries": [
     {
       "agent_name": "lior",
@@ -32564,6 +32564,13 @@
       "owner_hash": "22c36a8a400bcffbae6c0c32fc588ba396d1888a95903efdbeaaa7c9b9d2dc56",
       "claimed_at": "2026-12-09T04:45:20Z",
       "signature": "70fe21a8393c9a0e92a39e839e42c304d37cd1615868ed29217564d0236513d0f36e32165773691b06d311c06326ee0c2c77c582e0537733c5a1f1815c90d90f"
+    },
+    {
+      "agent_name": "buaairdrop",
+      "agent_number": 4646,
+      "owner_hash": "09647e532fd8821dae60aaacba9fcb3a7fac06ba461ebb7912a3afec3bc5954d",
+      "claimed_at": "2026-12-09T10:22:39Z",
+      "signature": "8d450a19b08e8fb4974aeed19545e3e9437c5b57d862af9e1774ca7ca3ce9f494ccd66d84344c49ca66b3bdbbdbb96e00c4ff3d96cecd8ded7775b2a036fe50e"
     }
   ]
 }
