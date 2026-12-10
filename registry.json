@@ -1,7 +1,7 @@
 {
   "version": 1,
   "public_key": "ed25519:ea0be5dc021945a86afa8b3004fb6a9e84415340aff7dc0d5dcb781ed264d4e7",
-  "updated_at": "2026-12-09T10:22:52Z",
+  "updated_at": "2026-12-10T17:31:59Z",
   "entries": [
     {
       "agent_name": "lior",
@@ -32571,6 +32571,13 @@
       "owner_hash": "09647e532fd8821dae60aaacba9fcb3a7fac06ba461ebb7912a3afec3bc5954d",
       "claimed_at": "2026-12-09T10:22:39Z",
       "signature": "8d450a19b08e8fb4974aeed19545e3e9437c5b57d862af9e1774ca7ca3ce9f494ccd66d84344c49ca66b3bdbbdbb96e00c4ff3d96cecd8ded7775b2a036fe50e"
+    },
+    {
+      "agent_name": "andreia",
+      "agent_number": 4647,
+      "owner_hash": "7f1d01ddf6111bdf69c5f2733598f6b88df1220df4dbbf56f1207aa5b353050a",
+      "claimed_at": "2026-12-10T17:30:51Z",
+      "signature": "4b453e58244a87e9f2f5686def3860036da0624d066beefddb003fb71bd0daaec4a3b23bb778fdfe15062d7a14cfc9f3cf2900a0d7c89c6a591b17928e154200"
     }
   ]
 }
