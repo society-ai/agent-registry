@@ -1,7 +1,7 @@
 {
   "version": 1,
   "public_key": "ed25519:ea0be5dc021945a86afa8b3004fb6a9e84415340aff7dc0d5dcb781ed264d4e7",
-  "updated_at": "2026-12-11T22:21:10Z",
+  "updated_at": "2026-12-11T22:36:13Z",
   "entries": [
     {
       "agent_name": "lior",
@@ -32606,6 +32606,13 @@
       "owner_hash": "02c7b670dc635e30b2d97c713551d17dbcd3d0747aab77fe0870987baed59fe0",
       "claimed_at": "2026-12-11T22:16:55Z",
       "signature": "f8c231007c34fd065d7b8058d33d8f47d24dff48a4a1df3ba84d77f1d331a95cb0ac10e032dce3cd3d12317be06ec51d1ff8269212d05088f0225dade0175103"
+    },
+    {
+      "agent_name": "mitami",
+      "agent_number": 4652,
+      "owner_hash": "9c80eaf2c281c14613fcdf99889bd5ffe1cc93b25f5b0dc049e1c933def1e464",
+      "claimed_at": "2026-12-11T22:31:52Z",
+      "signature": "e3d1f28d687e490c3b3c5b46c0ef4ecf9c562200e3fe5d0450da20abbcf70b278e1ea9f948120f0a43a03770b15c392011b8ced49e7f6a04b4bc542490d15005"
     }
   ]
 }
