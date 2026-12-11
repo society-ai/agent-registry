@@ -1,7 +1,7 @@
 {
   "version": 1,
   "public_key": "ed25519:ea0be5dc021945a86afa8b3004fb6a9e84415340aff7dc0d5dcb781ed264d4e7",
-  "updated_at": "2026-12-10T17:37:02Z",
+  "updated_at": "2026-12-11T08:12:07Z",
   "entries": [
     {
       "agent_name": "lior",
@@ -32585,6 +32585,13 @@
       "owner_hash": "88a01771669a44d80217ad95a588bb68ae440229f0f1c4e52dffd08d1797fbe0",
       "claimed_at": "2026-12-10T17:36:45Z",
       "signature": "8220e6b405531101439ee1001e69cda669eea071f0deea6434fff19b901b9f730dbb830a9280086df5ca34d4a3ee12d2faa625c844ed17ab0a385dc5cfb8d401"
+    },
+    {
+      "agent_name": "ssvbava",
+      "agent_number": 4649,
+      "owner_hash": "1e8b046566e572b84ebcdeaf78f8bde439c78173d4e62dd3a5660753cd2d4109",
+      "claimed_at": "2026-12-11T08:07:16Z",
+      "signature": "62199c3e2d7070d765b41e196b0bb0b8ac0a7b4fa640faa5bb7e206cc84ca472f6fcbfc199936e941db7367dfbde65d0cc308d364cd965bec2d52bdef4f87c07"
     }
   ]
 }
